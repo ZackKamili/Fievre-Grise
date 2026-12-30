@@ -1,0 +1,266 @@
+1
+00:00:00,900 --> 00:00:05,500
+Une fièvre circule dans une petite
+ville de vingt habitants.
+
+2
+00:00:06,000 --> 00:00:11,000
+Certains accusent l’eau du puits.
+D’autres, les contacts rapprochés.
+
+3
+00:00:11,600 --> 00:00:16,600
+Mais quand un voisin vous prévient,
+que faites-vous, concrètement ?
+
+4
+00:00:17,000 --> 00:00:19,200
+Vous changez vos habitudes ?
+
+5
+00:00:20,450 --> 00:00:25,400
+Dans Fièvre Grise, chaque habitant a
+sa propre mémoire.
+
+6
+00:00:25,900 --> 00:00:30,000
+Il se déplace, rencontre ses voisins et
+leur transmet des informations.
+
+7
+00:00:30,600 --> 00:00:35,000
+Pendant quatorze jours, on suit deux
+histoires en parallèle.
+
+8
+00:00:35,500 --> 00:00:39,450
+La propagation de la fièvre, et celle
+des croyances.
+
+9
+00:00:40,450 --> 00:00:45,400
+Au cœur de la simulation, le moteur Python
+fait avancer la ville, heure par heure.
+
+10
+00:00:45,900 --> 00:00:50,050
+Il calcule les contacts et met à jour
+l’état de chaque habitant.
+
+11
+00:00:50,500 --> 00:00:54,200
+Le moteur transmet ces données à
+l’interface de jeu.
+
+12
+00:00:54,650 --> 00:00:59,550
+Chaque étape est aussi enregistrée, pour
+pouvoir revenir sur un choix précis.
+
+13
+00:01:00,400 --> 00:01:05,150
+Dix-huit habitants suivent des règles. Deux
+autres utilisent un système hybride.
+
+14
+00:01:05,650 --> 00:01:10,100
+Pour eux, un calcul simple mesure la
+complexité de la situation.
+
+15
+00:01:10,550 --> 00:01:14,150
+En dessous de six points, OpenJEV
+décide seul.
+
+16
+00:01:14,600 --> 00:01:19,500
+À partir de six, Gemma propose des options.
+OpenJEV garde la main sur le choix.
+
+17
+00:01:21,300 --> 00:01:25,200
+Voici les quatorze jours de la partie,
+en accéléré.
+
+18
+00:01:25,700 --> 00:01:30,000
+Au départ, deux habitants sont contagieux.
+Leur nombre grimpe jusqu’à sept.
+
+19
+00:01:32,200 --> 00:01:35,000
+À la fin, une seule personne reste
+contagieuse.
+
+20
+00:01:35,500 --> 00:01:39,550
+En tout, douze habitants ont connu la
+fièvre, sur vingt.
+
+21
+00:01:41,140 --> 00:01:43,650
+Cet habitant prend deux fois la même décision.
+
+22
+00:01:43,940 --> 00:01:45,590
+Il reste chez lui.
+
+23
+00:01:46,000 --> 00:01:49,300
+Pourtant, le chemin qui l’y mène
+change complètement.
+
+24
+00:01:49,700 --> 00:01:53,000
+Le premier jour, à huit heures,
+la situation est simple.
+
+25
+00:01:53,000 --> 00:01:57,100
+OpenJEV choisit directement
+parmi quatre actions possibles.
+
+26
+00:01:57,300 --> 00:02:00,100
+Aucun appel au modèle génératif.
+
+27
+00:02:00,550 --> 00:02:04,100
+Le quatrième jour,
+le dispensaire diffuse un bulletin.
+
+28
+00:02:04,100 --> 00:02:07,500
+Il évoque le risque lié
+aux contacts rapprochés.
+
+29
+00:02:08,000 --> 00:02:12,000
+À seize heures, le score de complexité
+atteint le seuil de six.
+
+30
+00:02:12,000 --> 00:02:14,600
+Gemma propose trois options.
+
+31
+00:02:14,950 --> 00:02:16,650
+OpenJEV les classe.
+
+32
+00:02:16,800 --> 00:02:18,600
+Rester chez soi arrive en tête,
+
+33
+00:02:18,700 --> 00:02:21,400
+et le moteur Python valide ce choix.
+
+34
+00:02:22,000 --> 00:02:25,250
+Sur les cinquante-six décisions observées,
+
+35
+00:02:25,250 --> 00:02:28,800
+deux seulement ont nécessité
+cette délibération.
+
+36
+00:02:30,400 --> 00:02:35,550
+Au même moment, dans le quartier bas, le
+commerçant reçoit le même bulletin.
+
+37
+00:02:36,000 --> 00:02:40,100
+Mais lui hésite entre plusieurs
+explications. Son score monte à sept.
+
+38
+00:02:40,600 --> 00:02:45,100
+Cette fois, réduire ses contacts arrive
+devant la poursuite de sa routine.
+
+39
+00:02:45,650 --> 00:02:49,100
+Un même message, deux réactions
+différentes.
+
+40
+00:02:51,800 --> 00:02:54,000
+Regardons maintenant la justification
+du commerçant.
+
+41
+00:02:54,450 --> 00:02:59,400
+Le modèle affirme que le dispensaire a donné un
+ordre. Or, le bulletin évoquait une hypothèse.
+
+42
+00:03:00,050 --> 00:03:04,700
+Le moteur vérifie que l’action choisie
+est permise dans la simulation.
+
+43
+00:03:05,050 --> 00:03:09,450
+Il ne garantit pas l’exactitude de
+chaque phrase produite par le modèle.
+
+44
+00:03:10,400 --> 00:03:14,150
+Combien de temps prend une décision
+sur cette machine ?
+
+45
+00:03:14,650 --> 00:03:20,650
+Pour les cinquante-quatre réflexes, le temps
+médian est d’environ une seconde et demie.
+
+46
+00:03:21,100 --> 00:03:25,350
+Les deux délibérations ont pris un peu
+plus de sept secondes chacune.
+
+47
+00:03:25,850 --> 00:03:29,450
+Deux cas, c’est trop peu pour
+généraliser cet écart.
+
+48
+00:03:30,450 --> 00:03:34,350
+Et du côté des croyances, la ville
+a-t-elle fini par s’accorder ?
+
+49
+00:03:34,850 --> 00:03:40,600
+Sur les vingt habitants, onze ont retenu
+la cause prévue par le scénario.
+
+50
+00:03:41,150 --> 00:03:45,750
+Pourtant, à la fin de la partie, aucun
+récit commun n’a émergé.
+
+51
+00:03:46,050 --> 00:03:49,550
+La fièvre recule, mais le désaccord
+persiste.
+
+52
+00:03:50,500 --> 00:03:55,600
+Le rejeu permet de remonter de l’action aux
+informations disponibles à cet instant.
+
+53
+00:03:56,100 --> 00:04:00,900
+On peut ainsi retrouver ce qui a déclenché une
+délibération et comparer les options.
+
+54
+00:04:01,400 --> 00:04:05,300
+Pour aller plus loin, il faudra varier
+les scénarios et les populations.
+
+55
+00:04:05,700 --> 00:04:09,200
+Et surtout, vérifier les
+justifications à la source.
+
