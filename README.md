@@ -1,12 +1,31 @@
-# FIÈVRE GRISE · Corvale
+[![Fièvre Grise · Corvale — Simulation multi-agents](docs/corvale/Corvale-GitHub.jpg)](https://github.com/ZackKamili/Fievre-Grise/releases/tag/v2.4.0)
 
-**Quand un habitant doit-il réfléchir avant d’agir ?** Dans la ville fictive de Corvale, une fièvre se propage. Une rumeur accuse le puits. Le dispensaire évoque les contacts rapprochés. Chaque habitant doit décider qui croire, où se rendre et qui prévenir, à partir de ce qu’il a réellement appris.
+[![Tests sur Windows et Ubuntu](https://github.com/ZackKamili/Fievre-Grise/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/ZackKamili/Fievre-Grise/actions/workflows/ci.yml)
+![Python 3.11 et 3.12](https://img.shields.io/badge/Python-3.11%20%7C%203.12-315876)
+![Godot 4.4.1](https://img.shields.io/badge/Godot-4.4.1-326995)
+![OpenJEV 2B](https://img.shields.io/badge/OpenJEV-2B-11665e)
+![Gemma 3 1B](https://img.shields.io/badge/Gemma%203-1B-82530f)
 
-[![Corvale au quatrième jour, avec les trois propositions du parent et la décision validée](docs/corvale/deliberative.png)](docs/corvale/Corvale.mp4)
+# Fièvre Grise · Corvale
 
-**[Voir le documentaire · 4 min 10](docs/corvale/Corvale.mp4)** · [Sous-titres français](docs/corvale/Corvale.fr.srt) · [Rejeu](docs/corvale/Corvale-4207.zip) · [56 décisions](docs/corvale/decisions.csv) · [Courbe horaire](docs/corvale/evolution.csv)
+**Comment un habitant décide-t-il qui croire et comment agir ?** À Corvale, une rumeur accuse le puits. Le dispensaire évoque les contacts rapprochés. Dans cette simulation multi-agents, chaque habitant réagit aux informations qu’il reçoit et aux souvenirs qu’il conserve.
 
-Le quatrième jour, le dispensaire diffuse un bulletin. Un parent décide de rester chez lui. Un commerçant réduit ses contacts. Le rejeu permet de remonter de chaque choix aux informations disponibles, aux options considérées et à leur classement.
+Python simule la ville et Godot permet d’inspecter les décisions. Pour une situation simple, OpenJEV choisit directement l’action. Si le seuil de complexité est atteint, Gemma propose trois options, OpenJEV les classe et Python vérifie l’action retenue.
+
+**[Télécharger le documentaire Full HD · 4 min 10](https://github.com/ZackKamili/Fievre-Grise/releases/download/v2.4.0/Fievre-Grise-Corvale.mp4)** · [Version 720p](docs/corvale/Corvale.mp4) · [Sous-titres français](docs/corvale/Corvale.fr.srt)
+
+[Architecture](#architecture) · [Démarrage rapide](#essayer-le-projet-en-quelques-minutes) · [Rejeu](docs/corvale/Corvale-4207.zip) · [Décisions](docs/corvale/decisions.csv) · [Courbe horaire](docs/corvale/evolution.csv)
+
+## Deux habitants face au même message
+
+Au quatrième jour, un parent décide de rester chez lui et un commerçant réduit ses contacts. Le même bulletin du dispensaire a déclenché les deux seules délibérations de cette partie.
+
+Sur 14 jours simulés, **18 habitants ont suivi des règles et 2 ont utilisé le moteur hybride**. Pour ces deux habitants, OpenJEV a traité **54 des 56 décisions sans appel à Gemma**. L’inspecteur montre les informations disponibles, les propositions et leur classement.
+
+[![Jour 4, décision du parent dans Godot. OpenJEV privilégie la deuxième proposition, rester chez soi.](docs/corvale/deliberative.png)](docs/corvale/Corvale.mp4)
+
+<details>
+<summary>Chapitres du documentaire et méthode de réalisation</summary>
 
 | Repère vidéo | Séquence |
 |---|---|
@@ -22,7 +41,7 @@ Le quatrième jour, le dispensaire diffuse un bulletin. Un parent décide de res
 
 La vidéo utilise les captures du rejeu, des graphiques calculés à partir de la partie et une narration française de synthèse. Si le lecteur intégré est indisponible, télécharger le MP4 pour accéder aux chapitres et aux sous-titres.
 
-Godot affiche la ville en pixel art. Python simule les déplacements, les contacts, les croyances et la mémoire. En mode hybride, OpenJEV choisit directement les actions simples. Quand plusieurs indices rendent la situation complexe, le modèle génératif associé à l’habitant propose trois options. OpenJEV les classe, puis Python vérifie l’action retenue avant de l’appliquer.
+</details>
 
 ## Vérifier les résultats avec Python seul
 
